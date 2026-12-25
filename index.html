@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Сайт для салона красоты от 6 000 ₽, макет бесплатно – студия «Мастер»</title>
+<meta name="description" content="Делаю сайты для салонов красоты, студий маникюра и парикмахерских: услуги, цены, работы и запись. От 6 000 ₽. Сначала бесплатный макет, потом вы решаете. Работаю онлайн.">
+<link rel="canonical" href="https://irinamaster.com/sajt-dlya-salona">
+<link rel="icon" href="assets/logo-krug-zoloto.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+#sl{--em:#0F6B5C;--deep:#0B5448;--mint:#EAF4F0;--mint2:#D5E9E1;--saf:#F5B82E;--slab:"Bitter",Rockwell,Georgia,serif;--text:"Golos Text","Segoe UI",system-ui,sans-serif;--gut:clamp(1.25rem,4vw,4rem);--ease:cubic-bezier(.23,1,.32,1);font:400 1.0625rem/1.55 var(--text);color:var(--deep);background:var(--mint);-webkit-font-smoothing:antialiased;overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:76px}body{margin:0}
+#sl *,#sl *::before,#sl *::after{box-sizing:border-box}
+#sl :where(h1,h2,h3,p,ul,ol,dl,dd,figure){margin:0;padding:0}#sl :where(ul,ol){list-style:none}#sl img{display:block;max-width:100%}
+#sl a{color:inherit}#sl :focus-visible{outline:3px solid var(--saf);outline-offset:3px;border-radius:4px}
+#sl .in{max-width:76rem;margin:0 auto;padding-inline:var(--gut)}
+#sl h1,#sl h2,#sl h3{font-family:var(--slab);font-weight:800;letter-spacing:-.012em;text-wrap:balance}
+#sl h1{font-size:clamp(2.25rem,1.2rem + 3.3vw,3.5rem);line-height:1.06}
+#sl h2{font-size:clamp(1.75rem,1.3rem + 1.5vw,2.35rem);line-height:1.14;color:var(--em)}
+#sl .btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:50px;padding:.7rem 1.5rem;border-radius:99px;font-weight:600;text-decoration:none;text-align:center;transition:transform .2s var(--ease)}
+#sl .btn svg{width:1.25em;height:1.25em;flex:none}#sl .btn:active{transform:scale(.97)}
+#sl .btn-s{background:var(--saf);color:#0a4a3f;box-shadow:0 5px 0 -1px #BF8514}#sl .btn-e{background:var(--em);color:var(--mint)}#sl .btn-l{box-shadow:inset 0 0 0 2px currentColor}
+/* шапка */
+#sl .top{position:sticky;top:0;z-index:9;background:#0a4a3f;color:var(--mint)}
+#sl .top .in{display:flex;align-items:center;gap:1.6rem;height:66px}
+#sl .top img{width:48px;height:48px}#sl .top nav{display:flex;gap:1.7rem;margin-left:auto}#sl .top nav a{text-decoration:none;font-weight:500;padding:.6rem 0}#sl .top nav a:hover{color:var(--saf)}
+#sl .top .btn{min-height:44px;padding:.4rem 1.25rem;box-shadow:none}
+/* первый экран */
+#sl .hero{background:var(--em) linear-gradient(rgb(234 244 240/.055) 1px,transparent 1px) 0 0/40px 40px;background-image:linear-gradient(rgb(234 244 240/.055) 1px,transparent 1px),linear-gradient(90deg,rgb(234 244 240/.055) 1px,transparent 1px);background-size:40px 40px;color:var(--mint)}
+#sl .hero .in{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(1.5rem,4vw,4rem);align-items:center;min-height:min(calc(100svh - 66px),680px);padding-block:1.6rem}
+#sl .hero h1{color:var(--saf)}
+#sl .hero__p{margin-top:1.1rem;font-size:1.18rem;max-width:33em}
+#sl .hero__price{margin-top:.9rem;font:700 1.35rem/1.25 var(--slab)}
+#sl .hero__cta{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.5rem}
+#sl .try{margin-top:1.7rem;padding-top:1.3rem;border-top:1px solid rgb(234 244 240/.28);display:grid;grid-template-columns:1fr auto;gap:.5rem 1.8rem;max-width:36rem}
+#sl .try label,#sl .try legend{font-weight:600;padding:0;display:block;margin-bottom:.5rem}
+#sl .try input[type=text]{width:100%;height:50px;border:0;border-radius:10px;padding:0 1rem;font:500 1.06rem var(--text);color:var(--deep);background:var(--mint)}
+#sl .try input[type=text]::placeholder{color:#4d7a70}
+#sl .try fieldset{border:0;margin:0;padding:0;min-width:0}
+#sl .tips{display:flex;gap:.55rem;padding-top:4px}
+#sl .tip{position:relative;width:38px;height:50px;cursor:pointer}
+#sl .tip input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+#sl .tip i{display:block;width:34px;height:50px;margin:auto;border-radius:17px 17px 9px 9px;background:linear-gradient(100deg,transparent 24%,rgb(255 255 255/.6) 30%,transparent 42%),var(--c);transition:transform .25s var(--ease)}
+#sl .tip input:checked+i{transform:translateY(-7px);box-shadow:0 0 0 2px var(--em),0 0 0 4.5px var(--saf)}
+#sl .tip input:focus-visible+i{outline:3px solid #fff;outline-offset:5px}
+/* телефон с примеркой */
+#sl .ph{--a:#7a1626;--b:#fbeff0;--t:#5d0f1d;justify-self:center;width:min(282px,74vw);background:#083c33;border-radius:42px;padding:10px;box-shadow:0 30px 50px -18px rgb(4 30 26/.65)}
+#sl .ph__s{border-radius:33px;overflow:hidden;background:var(--b);color:var(--t);transition:background-color .4s,color .4s}
+#sl .ph__pic{position:relative;aspect-ratio:1/.86;overflow:hidden}
+#sl .ph__pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .45s}#sl .ph__pic img.on{opacity:1}
+#sl .ph__b{padding:1rem 1.1rem 1.15rem}
+#sl .ph__n{font:700 1.5rem/1.12 var(--slab);overflow-wrap:anywhere;min-height:1.12em}
+#sl .ph__k{font-size:.92rem;margin-top:.2rem}
+#sl .ph__r{display:flex;justify-content:space-between;gap:1rem;font-size:.92rem;padding:.42rem 0;border-bottom:1px solid color-mix(in srgb,var(--t) 22%,transparent)}
+#sl .ph__r:first-of-type{margin-top:.55rem}
+#sl .ph__go{display:block;margin-top:.9rem;text-align:center;border-radius:99px;padding:.62rem;font-weight:600;font-size:.96rem;background:var(--a);color:#fff;transition:background-color .4s}
+#sl .ph__note{margin:.9rem auto 0;text-align:center;font-size:.92rem;max-width:22rem}
+/* блоки */
+#sl section{padding-block:clamp(2.8rem,5vw,4.2rem)}
+#sl .lead{margin-top:.7rem;max-width:44em}
+#sl .ask{margin-top:1.6rem;border-top:3px solid var(--em)}
+#sl .ask div{display:grid;grid-template-columns:.8fr 1.2fr;gap:.2rem 2.5rem;padding:.78rem 0;border-bottom:1px solid #b5d3c9}
+#sl .ask dt{font:700 1.14rem/1.35 var(--slab);color:var(--em)}
+#sl .works{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem 1.4rem;margin-top:1.6rem}
+#sl .works a{display:block;text-decoration:none}#sl .works img{width:100%;height:auto;aspect-ratio:990/510;object-fit:cover;border-radius:12px}
+#sl .works b{display:block;font:700 1.1rem/1.3 var(--slab);color:var(--em);margin-top:.6rem}#sl .works a:hover b{text-decoration:underline;text-underline-offset:.2em}
+#sl .works .you{border-radius:12px;background:var(--saf);padding:1.3rem 1.4rem;display:flex;flex-direction:column;justify-content:center;gap:.9rem;color:#0a4a3f}
+#sl .works .you p{font:700 1.3rem/1.25 var(--slab)}#sl .works .you .btn{display:inline-flex;align-self:start}
+#sl .pr{background:var(--mint2)}
+#sl .cols{display:grid;grid-template-columns:repeat(3,1fr);margin-top:1.6rem;background:#f8fcfa;border-top:6px solid var(--em)}
+#sl .cols>div{padding:1.4rem 1.6rem 1.5rem}#sl .cols>div+div{border-left:1px solid #b5d3c9}
+#sl .cols h3{font-size:1.25rem;color:var(--em)}#sl .cols strong{display:block;font:800 1.75rem/1.2 var(--slab);margin:.15rem 0 .7rem}
+#sl .cols li{padding:.34rem 0 .34rem 1.3rem;position:relative}#sl .cols li::before{content:"";position:absolute;left:0;top:.95em;width:.7rem;height:3px;background:var(--saf)}
+#sl .small{margin-top:1rem;max-width:56em}
+#sl .steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:2.2rem;margin-top:1.6rem}
+#sl .steps li{counter-increment:s}#sl .steps li::before{content:counter(s);display:block;font:800 2.6rem/1 var(--slab);color:var(--saf);-webkit-text-stroke:1px #a97709}
+#sl .steps h3{font-size:1.25rem;color:var(--em);margin:.5rem 0 .3rem}
+#sl .faq{padding-top:0}#sl .faq details{border-bottom:1px solid #b5d3c9}#sl .faq details:first-of-type{margin-top:1.3rem;border-top:3px solid var(--em)}
+#sl .faq summary{cursor:pointer;font:700 1.12rem/1.35 var(--slab);color:var(--em);padding:.95rem 2.2rem .95rem 0;list-style:none;position:relative}
+#sl .faq summary::-webkit-details-marker{display:none}#sl .faq summary::after{content:"+";position:absolute;right:.3rem;top:.6rem;font-size:1.6rem;line-height:1.2}#sl .faq details[open] summary::after{content:"–"}
+#sl .faq details p{padding:0 2rem 1.1rem 0;max-width:46em}
+#sl .end{background:var(--saf);color:#0a4a3f}#sl .end h2{color:#0a4a3f}#sl .end .hero__cta{margin-top:1.5rem}
+@media(max-width:860px){
+#sl .top nav{display:none}#sl .top .btn{margin-left:auto}
+#sl .hero .in{grid-template-columns:1fr;min-height:0;padding-block:1.7rem 2.2rem}
+#sl .hero__p{font-size:1.08rem}#sl .hero__cta .btn{flex:1 1 100%}
+#sl .try{grid-template-columns:1fr;gap:1.1rem}#sl .tips{gap:.9rem;padding-top:8px}
+#sl .ask div{grid-template-columns:1fr}#sl .cols,#sl .steps{grid-template-columns:1fr}#sl .steps{gap:1.4rem}
+#sl .cols>div+div{border-left:0;border-top:1px solid #b5d3c9}
+#sl .works{grid-template-columns:1fr 1fr;gap:1.2rem .9rem}#sl .works b{font-size:1rem}#sl .works .you{grid-column:1/-1}#sl .works a:nth-child(5){grid-column:1/-1}
+#sl .end .btn{width:100%}}
+@media(min-width:861px) and (max-height:700px){#sl .try{margin-top:1.2rem;padding-top:1rem}#sl .hero__cta{margin-top:1.1rem}#sl .ph{width:258px}#sl .ph__pic{aspect-ratio:1/.74}#sl .ph__note{margin-top:.6rem}#sl section{padding-block:2.3rem}#sl .works{gap:1rem 1.3rem;margin-top:1.1rem}#sl .works b{margin-top:.4rem;font-size:1.04rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#sl *{transition:none!important}}
+#sl .foot__in,#sl .foot__bottom{max-width:calc(76rem - 2*var(--gut))}
+#sl .foot { background: #0a4a3f; color: var(--mint); padding: clamp(2.8rem, 6vw, 4.5rem) clamp(1.25rem, 5vw, 4rem) 1.6rem; position: relative; }
+#sl .foot::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 6px; background: repeating-linear-gradient(90deg, var(--saf) 0 2px, transparent 2px 14px); opacity: .55; }
+#sl .foot__in { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: clamp(2rem, 4vw, 3.5rem); }
+#sl .foot__brand { display: flex; gap: 1rem; align-items: center; }
+#sl .foot__brand img { width: 64px; height: 64px; flex: none; }
+#sl .foot__brand b { display: block; font-family: var(--slab); font-weight: 800; font-size: 1.45rem; color: var(--saf); line-height: 1.1; }
+#sl .foot__brand span { display: block; font-size: .95rem; color: rgb(234 244 240 / .8); margin-top: .2rem; }
+#sl .foot__lead { margin-top: 1.3rem; font-family: var(--slab); font-weight: 600; font-size: 1.1rem; line-height: 1.35; color: var(--mint); max-width: 30ch; }
+#sl .foot h3 { font-family: var(--slab); font-weight: 700; font-size: 1rem; color: var(--saf); letter-spacing: .04em; text-transform: uppercase; }
+#sl .foot__nav { margin-top: 1rem; display: grid; gap: .55rem; }
+#sl .foot__nav a { color: var(--mint); text-decoration: none; width: fit-content; border-bottom: 1px solid transparent; transition: border-color .2s, color .2s; }
+#sl .foot__nav a:hover { color: var(--saf); border-color: var(--saf); }
+#sl .foot__soc { margin-top: 1rem; display: flex; gap: .7rem; flex-wrap: wrap; }
+#sl .foot__soc a { width: 3rem; height: 3rem; border-radius: 50%; display: grid; place-items: center; background: var(--saf); color: #0a4a3f; box-shadow: 0 5px 0 -1px #BF8514; transition: transform .2s; }
+#sl .foot__soc a:hover { transform: translateY(-3px); }
+#sl .foot__soc svg { width: 1.45rem; height: 1.45rem; }
+#sl .foot__contact { margin-top: 1.1rem; font-size: .98rem; color: rgb(234 244 240 / .85); }
+#sl .foot__contact a { color: var(--mint); text-decoration-color: var(--saf); text-underline-offset: .2em; }
+#sl .foot__bottom { max-width: 1180px; margin: clamp(2.2rem, 5vw, 3.2rem) auto 0; padding-top: 1.2rem; border-top: 1px solid rgb(234 244 240 / .18); display: flex; justify-content: space-between; gap: .6rem 2rem; flex-wrap: wrap; font-size: .88rem; color: rgb(234 244 240 / .65); }
+#sl .foot__bottom a { color: rgb(234 244 240 / .85); }
+#sl .foot__docs { display: flex; gap: .4rem 1.4rem; flex-wrap: wrap; }
+#sl .foot a:focus-visible { outline: 3px solid var(--saf); outline-offset: 3px; }
+@media (max-width: 860px) { #sl .foot__in { grid-template-columns: 1fr; } }
+#sl .foot { background: #0a4a3f; color: var(--mint); padding: clamp(2.8rem, 6vw, 4.5rem) clamp(1.25rem, 5vw, 4rem) 1.6rem; position: relative; }
+#sl .foot::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 6px; background: repeating-linear-gradient(90deg, var(--saf) 0 2px, transparent 2px 14px); opacity: .55; }
+#sl .foot__in { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: clamp(2rem, 4vw, 3.5rem); }
+#sl .foot__brand { display: flex; gap: 1rem; align-items: center; }
+#sl .foot__brand img { width: 64px; height: 64px; flex: none; }
+#sl .foot__brand b { display: block; font-family: var(--slab); font-weight: 800; font-size: 1.45rem; color: var(--saf); line-height: 1.1; }
+#sl .foot__brand span { display: block; font-size: .95rem; color: rgb(234 244 240 / .8); margin-top: .2rem; }
+#sl .foot__lead { margin-top: 1.3rem; font-family: var(--slab); font-weight: 600; font-size: 1.1rem; line-height: 1.35; color: var(--mint); max-width: 30ch; }
+#sl .foot h3 { font-family: var(--slab); font-weight: 700; font-size: 1rem; color: var(--saf); letter-spacing: .04em; text-transform: uppercase; }
+#sl .foot__nav { margin-top: 1rem; display: grid; gap: .55rem; }
+#sl .foot__nav a { color: var(--mint); text-decoration: none; width: fit-content; border-bottom: 1px solid transparent; transition: border-color .2s, color .2s; }
+#sl .foot__nav a:hover { color: var(--saf); border-color: var(--saf); }
+#sl .foot__soc { margin-top: 1rem; display: flex; gap: .7rem; flex-wrap: wrap; }
+#sl .foot__soc a { width: 3rem; height: 3rem; border-radius: 50%; display: grid; place-items: center; background: var(--saf); color: #0a4a3f; box-shadow: 0 5px 0 -1px #BF8514; transition: transform .2s; }
+#sl .foot__soc a:hover { transform: translateY(-3px); }
+#sl .foot__soc svg { width: 1.45rem; height: 1.45rem; }
+#sl .foot__contact { margin-top: 1.1rem; font-size: .98rem; color: rgb(234 244 240 / .85); }
+#sl .foot__contact a { color: var(--mint); text-decoration-color: var(--saf); text-underline-offset: .2em; }
+#sl .foot__bottom { max-width: 1180px; margin: clamp(2.2rem, 5vw, 3.2rem) auto 0; padding-top: 1.2rem; border-top: 1px solid rgb(234 244 240 / .18); display: flex; justify-content: space-between; gap: .6rem 2rem; flex-wrap: wrap; font-size: .88rem; color: rgb(234 244 240 / .65); }
+#sl .foot__bottom a { color: rgb(234 244 240 / .85); }
+#sl .foot__docs { display: flex; gap: .4rem 1.4rem; flex-wrap: wrap; }
+#sl .foot a:focus-visible { outline: 3px solid var(--saf); outline-offset: 3px; }
+@media (max-width: 860px) { #sl .foot__in { grid-template-columns: 1fr; } }
+#sl .foot a{overflow-wrap:anywhere}
+#sl .foot__in,#sl .foot__bottom{max-width:calc(76rem - 2*var(--gut))}
+</style>
+</head>
+<body>
+<div class="sl" id="sl">
+<header class="top" id="top"><div class="in"><img src="assets/logo-krug-zoloto.png" width="48" height="48" alt="Студия «Мастер»">
+<nav aria-label="Разделы страницы"><a href="#chto">Что будет на сайте</a><a href="#raboty">Работы</a><a href="#ceny">Цены</a><a href="#voprosy">Вопросы</a></nav>
+<a class="btn btn-s js-tg" href="https://t.me/Irina_Ledi_tg" target="_blank" rel="noopener">Написать</a></div></header>
+<main>
+<div class="hero"><div class="in">
+<div><h1>Сайт для салона красоты</h1>
+<p class="hero__p">Услуги, цены, работы мастеров и запись – на одной странице. Сначала я бесплатно делаю макет по вашей заявке, а потом мы его обсуждаем.</p>
+<p class="hero__price">Готовый сайт – от 6&nbsp;000&nbsp;₽</p>
+<div class="hero__cta"><a class="btn btn-s js-tg" href="https://t.me/Irina_Ledi_tg" target="_blank" rel="noopener">Получить макет бесплатно</a><a class="btn btn-l" href="#raboty">Посмотреть работы</a></div>
+<div class="try"><div><label for="nm">Как называется ваш салон?</label><input id="nm" type="text" maxlength="26" autocomplete="off" placeholder="Например, Лаванда"></div>
+<fieldset><legend>Какой оттенок ближе?</legend><div class="tips">
+<label class="tip" style="--c:#7a1626" title="Бордо"><input type="radio" name="ton" value="bordo" aria-label="Бордо" checked><i></i></label>
+<label class="tip" style="--c:#5a2ca0" title="Фиалка"><input type="radio" name="ton" value="fialka" aria-label="Фиалка"><i></i></label>
+<label class="tip" style="--c:#e58aa6" title="Роза"><input type="radio" name="ton" value="roza" aria-label="Роза"><i></i></label>
+<label class="tip" style="--c:#8fc7a4" title="Мята"><input type="radio" name="ton" value="myata" aria-label="Мята"><i></i></label></div></fieldset></div></div>
+<div><div class="ph" id="ph"><div class="ph__s"><div class="ph__pic"><img class="on" data-t="bordo" src="assets/ton-bordo.webp" alt="Маникюр в оттенке бордо"><img data-t="fialka" src="assets/ton-fialka.webp" alt=""><img data-t="roza" src="assets/ton-roza.webp" alt=""><img data-t="myata" src="assets/ton-myata.webp" alt=""></div>
+<div class="ph__b"><p class="ph__n" id="phn" aria-live="polite">Ваш салон</p><p class="ph__k">Салон красоты</p><div class="ph__r"><span>Маникюр</span><span>ваша цена</span></div><div class="ph__r"><span>Стрижка</span><span>ваша цена</span></div><span class="ph__go">Записаться</span></div></div></div>
+<p class="ph__note">Это набросок. В макете будут ваши фото, услуги и цены.</p></div>
+</div></div>
+
+<section id="chto"><div class="in"><h2>Клиентка спрашивает, сайт отвечает</h2><p class="lead">Вы работаете с клиентами и не можете всё время сидеть в телефоне. На сайте ответы есть сразу.</p>
+<dl class="ask">
+<div><dt>Сколько стоит?</dt><dd>Прайс по услугам: маникюр, волосы, брови, ресницы. Видно с телефона, без переписки.</dd></div>
+<div><dt>А как вы делаете?</dt><dd>Фотографии ваших работ, разложенные по услугам.</dd></div>
+<div><dt>Можно вам доверять?</dt><dd>Мастера, отзывы и фото салона. Отзывы беру только настоящие.</dd></div>
+<div><dt>Как записаться?</dt><dd>Кнопка сразу открывает ваш Telegram, WhatsApp или онлайн-запись, если она у вас есть.</dd></div>
+<div><dt>Где вы находитесь и до скольких работаете?</dt><dd>Адрес, часы работы, карта и как пройти от остановки.</dd></div>
+</dl></div></section>
+
+<section id="raboty" style="padding-top:0"><div class="in"><h2>Сайты салонов и студий красоты</h2>
+<div class="works">
+<a href="https://irinamaster.com/bakuluka-salon" target="_blank" rel="noopener"><img src="assets/s-mk-bakuluka.webp" width="990" height="510" loading="lazy" alt="Сайт салона красоты BACULUCA nail на ноутбуке и телефоне"><b>BACULUCA nail, салон красоты</b></a>
+<a href="https://irinamaster.com/studiya-kramarenko" target="_blank" rel="noopener"><img src="assets/s-mk2-kramarenko.webp" width="990" height="510" loading="lazy" alt="Сайт школы-студии красоты на ноутбуке и телефоне"><b>Крамаренко, школа-студия красоты</b></a>
+<a href="https://irinamaster.com/rikka-saratov" target="_blank" rel="noopener"><img src="assets/s-mk2-rikka-v2.webp" width="990" height="510" loading="lazy" alt="Сайт студии маникюра «Рикка» на ноутбуке и телефоне"><b>«Рикка», студия маникюра</b></a>
+<a href="https://irinamaster.com/vkaif" target="_blank" rel="noopener"><img src="assets/s-mk2-vkaif.webp" width="990" height="510" loading="lazy" alt="Сайт студии красоты VKAIF на ноутбуке и телефоне"><b>VKAIF, студия красоты</b></a>
+<a href="https://irinamaster.com/territoriya-krasoty" target="_blank" rel="noopener"><img src="assets/s-mk2-territ.webp" width="990" height="510" loading="lazy" alt="Сайт парикмахерской «Территория красоты» на ноутбуке и телефоне"><b>«Территория красоты», парикмахерская</b></a>
+<div class="you"><p>Здесь может быть сайт вашего салона</p><a class="btn btn-e js-tg" href="https://t.me/Irina_Ledi_tg" target="_blank" rel="noopener">Получить макет</a></div>
+</div></div></section>
+
+<section class="pr" id="ceny"><div class="in"><h2>Сколько стоит сайт для салона</h2>
+<div class="cols">
+<div><h3>Старт</h3><strong>от 6&nbsp;000&nbsp;₽</strong><ul><li>Сайт с вашим названием, ценами, телефоном и адресом</li><li>Кнопки звонка и мессенджеров</li><li>Сайт по ссылке</li><li>Два круга правок</li></ul></div>
+<div><h3>Стандарт</h3><strong>от 18&nbsp;000&nbsp;₽</strong><ul><li>Всё из «Старта»</li><li>Ваши фото и тексты по каждой услуге</li><li>Форма заявки</li><li>Сайт на вашем адресе в интернете</li></ul></div>
+<div><h3>Под ключ</h3><strong>от 25&nbsp;000&nbsp;₽</strong><ul><li>Всё из «Стандарта»</li><li>Блоки с акциями и отзывами</li><li>Первый месяц поддержки</li></ul></div>
+</div>
+<p class="small">Макет и два круга правок бесплатно. Точную сумму назову до начала работы, когда посмотрю вашу задачу. Поддержка после запуска, если нужна: от 5&nbsp;000 до 15&nbsp;000&nbsp;₽ в месяц.</p></div></section>
+
+<section id="kak"><div class="in"><h2>Три шага до сайта</h2>
+<ol class="steps"><li><h3>Вы пишете мне</h3><p>Достаточно названия салона или ссылки на карточку в Яндекс Картах.</p></li><li><h3>Я делаю макет</h3><p>Бесплатно. Вы видите свой будущий сайт с вашими услугами и ценами и говорите, что поменять.</p></li><li><h3>Запускаем</h3><p>Переношу сайт в ваш аккаунт на Тильде или публикую на вашем адресе.</p></li></ol></div></section>
+
+<section class="faq" id="voprosy"><div class="in"><h2>Что обычно спрашивают</h2>
+<details open><summary>У меня есть соцсети и карточка на Картах. Зачем ещё сайт?</summary><p>На Картах рядом с вами показывают соседние салоны, а в соцсетях цены теряются среди постов. На сайте только вы: услуги, цены и кнопка записи. Ссылку на него можно поставить и в карточку, и в профиль.</p></details>
+<details><summary>У меня мало хороших фотографий. Что делать?</summary><p>Для макета хватит фото из соцсетей и карточки. Если их совсем мало, могу нарисовать картинки для сайта, это отдельная услуга.</p></details>
+<details><summary>Смогу ли я сама менять цены?</summary><p>Да. Когда переношу сайт на вашу Тильду, показываю, как менять тексты и цены. Если некогда, это можно оставить мне в поддержке.</p></details>
+<details><summary>А если макет не понравится?</summary><p>Вы ничего не платите. Макет бесплатный и ни к чему вас не обязывает.</p></details>
+</div></section>
+
+<section class="end" id="zayavka"><div class="in"><h2>Напишите название салона, и я сделаю макет</h2><p class="lead">Меня зовут Ирина. Отвечаю сама, работаю онлайн с заказчиками из любого города.</p>
+<div class="hero__cta"><a class="btn btn-e js-tg" href="https://t.me/Irina_Ledi_tg" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.4 4.1 2.9 11.3c-1.2.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.7c.3-1.3-.5-1.9-1.5-1.4ZM9.3 14.6l9.1-5.7c.4-.3.8-.1.5.2l-7.8 7-.3 3.2-1.5-4.7Z"/></svg>Написать в Telegram</a><a class="btn btn-l js-wa" href="https://wa.me/436607455001" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 1.9 2.9 4.6 4.1 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg>Написать в WhatsApp</a></div></div></section>
+</main>
+<footer class="foot" aria-label="Подвал сайта">
+    <div class="foot__in">
+      <div>
+        <div class="foot__brand"><img src="assets/logo-krug-zoloto.png" alt="Логотип студии «Мастер»" width="64" height="64" loading="lazy"><div><b>Студия «Мастер»</b><span>Ирина – сайты для малого бизнеса и предпринимателей</span></div></div>
+        <p class="foot__lead">Макет вашего сайта – бесплатно. Сначала смотрите, потом решаете.</p>
+      </div>
+      <nav aria-label="Разделы страницы">
+        <h3>На странице</h3><div class="foot__nav"><a href="#chto">Что будет на сайте</a><a href="#raboty">Работы</a><a href="#ceny">Цены</a><a href="#voprosy">Вопросы</a><a href="#zayavka">Написать мне</a></div>
+      </nav>
+      <div>
+        <h3>Написать мне</h3>
+        <div class="foot__soc">
+          <a href="https://t.me/Irina_Ledi_tg" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.4 4.1 2.9 11.3c-1.2.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.7c.3-1.3-.5-1.9-1.5-1.4ZM9.3 14.6l9.1-5.7c.4-.3.8-.1.5.2l-7.8 7-.3 3.2-1.5-4.7Z"/></svg></a>
+          <a href="https://wa.me/436607455001" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 1.9 2.9 4.6 4.1 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg></a>
+          <a href="https://www.facebook.com/profile.php?id=61596700586467" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1Z"/></svg></a>
+        </div>
+        <p class="foot__contact">Telegram: <a href="https://t.me/Irina_Ledi_tg" target="_blank" rel="noopener">@Irina_Ledi_tg</a><br>Отвечаю обычно в течение дня</p>
+      </div>
+    </div>
+    <div class="foot__bottom">
+      <span>© 2026 Ирина, студия «Мастер»</span>
+      <span class="foot__docs"><a href="https://irinamaster.com/">← Вернуться на главную</a><a href="https://irinamaster.com/politika" target="_blank">Политика обработки персональных данных</a><a href="https://irinamaster.com/soglasie" target="_blank">Согласие на обработку данных</a></span>
+    </div>
+  </footer>
+</div>
+<script>
+(function(){
+var T={bordo:['#7a1626','#fbeff0','#5d0f1d','бордо'],fialka:['#5a2ca0','#f3eefb','#3f1d75','фиалка'],roza:['#b8436a','#fdf0f4','#8a2a4a','роза'],myata:['#2f7a50','#eef7f1','#22593b','мята']};
+var nm=document.getElementById('nm'),ph=document.getElementById('ph'),out=document.getElementById('phn'),ton='bordo';
+function upd(){
+ var n=nm.value.trim(),c=T[ton];
+ out.textContent=n||'Ваш салон';
+ ph.style.setProperty('--a',c[0]);ph.style.setProperty('--b',c[1]);ph.style.setProperty('--t',c[2]);
+ ph.querySelectorAll('img').forEach(function(i){i.classList.toggle('on',i.dataset.t===ton)});
+ var m=encodeURIComponent('Здравствуйте, Ирина! Хочу бесплатный макет сайта для салона'+(n?' «'+n+'». Оттенок: '+c[3]:'')+'.');
+ document.querySelectorAll('.js-tg').forEach(function(a){a.href='https://t.me/Irina_Ledi_tg?text='+m});
+ document.querySelectorAll('.js-wa').forEach(function(a){a.href='https://wa.me/436607455001?text='+m});
+}
+nm.addEventListener('input',upd);
+document.querySelectorAll('[name=ton]').forEach(function(r){r.addEventListener('change',function(){ton=r.value;upd()})});
+upd();
+})();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Сайт для салона красоты", "serviceType": "Создание сайтов для салонов красоты, студий маникюра и парикмахерских", "url": "https://irinamaster.com/sajt-dlya-salona", "provider": {"@type": "Organization", "name": "Студия «Мастер»", "url": "https://irinamaster.com/"}, "offers": [{"@type": "Offer", "name": "Старт", "priceCurrency": "RUB", "priceSpecification": {"@type": "PriceSpecification", "minPrice": 6000, "priceCurrency": "RUB"}}, {"@type": "Offer", "name": "Стандарт", "priceCurrency": "RUB", "priceSpecification": {"@type": "PriceSpecification", "minPrice": 18000, "priceCurrency": "RUB"}}, {"@type": "Offer", "name": "Под ключ", "priceCurrency": "RUB", "priceSpecification": {"@type": "PriceSpecification", "minPrice": 25000, "priceCurrency": "RUB"}}]}</script>
+<style>#sl{-webkit-user-select:none;user-select:none}#sl input{-webkit-user-select:text;user-select:text}</style>
+<script>['contextmenu','dragstart','copy','cut'].forEach(function(e){document.addEventListener(e,function(v){if(!v.target.closest||!v.target.closest('input'))v.preventDefault()})});</script>
+</body></html>

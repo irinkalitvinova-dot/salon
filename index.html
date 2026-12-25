@@ -95,7 +95,9 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}body{margin:0}
 @media(min-width:861px) and (max-height:700px){#sl .try{margin-top:1.2rem;padding-top:1rem}#sl .hero__cta{margin-top:1.1rem}#sl .ph{width:258px}#sl .ph__pic{aspect-ratio:1/.74}#sl .ph__note{margin-top:.6rem}#sl section{padding-block:2.3rem}#sl .works{gap:1rem 1.3rem;margin-top:1.1rem}#sl .works b{margin-top:.4rem;font-size:1.04rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#sl *{transition:none!important}}
 #sl .foot__in,#sl .foot__bottom{max-width:calc(76rem - 2*var(--gut))}
-#sl .hint{margin-top:.7rem;font-size:1rem;line-height:1.45;max-width:36rem}#sl .hint a{color:inherit;font-weight:600;text-underline-offset:3px}
+#sl .hint{margin-top:.7rem;font-size:1rem;line-height:1.45;max-width:36rem}#sl .hero__cta--2{align-items:flex-start;flex-wrap:nowrap}#sl .get{width:21.5rem;flex:none}#sl .get .hint{font-size:.98rem}
+@media(max-width:860px){#sl .hero__cta--2{flex-wrap:wrap;row-gap:1.4rem}#sl .get{width:100%}#sl .get .btn{width:100%}}
+#sl .hint a{color:inherit;font-weight:600;text-underline-offset:3px}
 @media(min-width:861px) and (max-height:700px){#sl .hint{margin-top:.55rem;font-size:.97rem}#sl .hero .in{padding-block:1.1rem}}
 #sl .foot { background: #0a4a3f; color: var(--mint); padding: clamp(2.8rem, 6vw, 4.5rem) clamp(1.25rem, 5vw, 4rem) 1.6rem; position: relative; }
 #sl .foot::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 6px; background: repeating-linear-gradient(90deg, var(--saf) 0 2px, transparent 2px 14px); opacity: .55; }
@@ -157,8 +159,7 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}body{margin:0}
 <div><h1>Сайт для салона красоты</h1>
 <p class="hero__p">Услуги, цены, работы мастеров и запись – на одной странице. Сначала я бесплатно делаю макет по вашей заявке, а потом мы его обсуждаем.</p>
 <p class="hero__price">Готовый сайт – от 6&nbsp;000&nbsp;₽</p>
-<div class="hero__cta"><a class="btn btn-s js-tg" href="https://t.me/Irina_Ledi_tg" target="_blank" rel="noopener">Получить макет бесплатно</a><a class="btn btn-l" href="#raboty">Посмотреть работы</a></div>
-<p class="hint">Откроется Telegram, сообщение уже набрано – останется нажать «Отправить». Нет Telegram? <a class="js-wa" href="https://wa.me/436607455001" target="_blank" rel="noopener">Напишите в WhatsApp</a></p>
+<div class="hero__cta hero__cta--2"><div class="get"><a class="btn btn-s js-tg" href="https://t.me/Irina_Ledi_tg" target="_blank" rel="noopener">Получить макет бесплатно</a><p class="hint">Откроется Telegram с готовым сообщением, нажмите «Отправить». Нет Telegram? <a class="js-wa" href="https://wa.me/436607455001" target="_blank" rel="noopener">Напишите в WhatsApp</a></p></div><a class="btn btn-l" href="#raboty">Посмотреть работы</a></div>
 <div class="try"><div><label for="nm">Как называется ваш салон?</label><input id="nm" type="text" maxlength="26" autocomplete="off" placeholder="Например, Лаванда"></div>
 <fieldset><legend>Какой оттенок ближе?</legend><div class="tips">
 <label class="tip" style="--c:#7a1626" title="Бордо"><input type="radio" name="ton" value="bordo" aria-label="Бордо" checked><i></i></label>
